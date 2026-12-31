@@ -2,7 +2,7 @@
 
 Git commands from first commit to plumbing, each with a short description, the options worth knowing, and examples you can copy.
 
-**In a hurry?** Print the [one-page quick version (PDF)](docs/git-quick-reference.pdf).
+**In a hurry?** See the one-page quick version: [view it](docs/git-quick-reference.png) or [download the PDF](https://github.com/Omar-Emam/git-cheat-sheet/raw/main/docs/git-quick-reference.pdf) to print.
 
 **How to read this**
 
