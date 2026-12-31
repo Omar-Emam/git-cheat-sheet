@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 879 782" width="879" height="782" role="img" aria-label="Rebase" font-family="-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif">
+<title>Rebase</title><rect x="1" y="1" width="877" height="780" rx="14" fill="#fff" stroke="#D0D7DE" stroke-width="2"/>
+<path d="M75 191L363 191" fill="none" stroke="#D7191C" stroke-width="6" stroke-linecap="round"/>
+<path d="M171 191C219 191 219 270 267 270L363 270" fill="none" stroke="#2A9347" stroke-width="6" stroke-linecap="round"/>
+<path d="M75 455L363 455" fill="none" stroke="#D7191C" stroke-width="6" stroke-linecap="round"/>
+<path d="M171 455C219 455 219 534 267 534L363 534" fill="none" stroke="#8A939E" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 11"/>
+<path d="M363 455C411 455 411 534 459 534L555 534" fill="none" stroke="#2A9347" stroke-width="6" stroke-linecap="round"/>
+<circle cx="75" cy="191" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="171" cy="191" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="363" cy="191" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="267" cy="270" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="363" cy="270" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<path d="M380 191L444.0 191.2" stroke="#D7191C" stroke-width="5" fill="none"/><path d="M455.0 191.2L444.0 184.7L444.0 197.7Z" fill="#D7191C"/>
+<rect x="459" y="173" width="65" height="36" rx="7" fill="#D7191C"/>
+<path d="M380 270L444.0 270.4" stroke="#2A9347" stroke-width="5" fill="none"/><path d="M455.0 270.4L444.0 263.9L444.0 276.9Z" fill="#2A9347"/>
+<rect x="459" y="252" width="92" height="36" rx="7" fill="#2A9347"/>
+<circle cx="75" cy="455" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="171" cy="455" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="363" cy="455" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="267" cy="534" r="17" fill="#fff" stroke="#8A939E" stroke-width="3" stroke-dasharray="5 4"/>
+<circle cx="363" cy="534" r="17" fill="#fff" stroke="#8A939E" stroke-width="3" stroke-dasharray="5 4"/>
+<circle cx="459" cy="534" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="555" cy="534" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<path d="M380 455L444.0 455.2" stroke="#D7191C" stroke-width="5" fill="none"/><path d="M455.0 455.2L444.0 448.7L444.0 461.7Z" fill="#D7191C"/>
+<rect x="459" y="437" width="65" height="36" rx="7" fill="#D7191C"/>
+<path d="M572 534L636.0 534.4" stroke="#2A9347" stroke-width="5" fill="none"/><path d="M647.0 534.4L636.0 527.9L636.0 540.9Z" fill="#2A9347"/>
+<rect x="651" y="516" width="92" height="36" rx="7" fill="#2A9347"/>
+<path d="M507 603L507.0 567.4" stroke="#2A9347" stroke-width="3" fill="none"/><path d="M507.0 556.4L500.5 567.4L513.5 567.4Z" fill="#2A9347"/>
+<rect x="389" y="603" width="256" height="38" rx="8" fill="#DDF1DF" stroke="#2A9347" stroke-width="1.8"/>
+<circle cx="40" cy="751" r="9" fill="#D7191C"/>
+<circle cx="126" cy="751" r="9" fill="#2A9347"/>
+<circle cx="238" cy="751" r="9" fill="#8A939E"/>
+<rect x="28" y="690" width="823" height="36" rx="7" fill="#F6F8FA" stroke="#D0D7DE"/>
+<text x="32" y="103" font-size="17" fill="#57606A" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Before</text>
+<text x="75" y="196" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<text x="171" y="196" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<text x="363" y="196" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">E</text>
+<text x="267" y="275" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">C</text>
+<text x="363" y="275" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">D</text>
+<text x="491" y="196" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">main</text>
+<text x="505" y="275" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">feature</text>
+<text x="32" y="367" font-size="17" fill="#57606A" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">After: C and D are recreated on top of E</text>
+<text x="75" y="460" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<text x="171" y="460" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<text x="363" y="460" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">E</text>
+<text x="267" y="539" font-size="14" fill="#8A939E" text-anchor="middle" font-weight="700">C</text>
+<text x="363" y="539" font-size="14" fill="#8A939E" text-anchor="middle" font-weight="700">D</text>
+<text x="459" y="539" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">C&#x27;</text>
+<text x="555" y="539" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">D&#x27;</text>
+<text x="491" y="460" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">main</text>
+<text x="697" y="539" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">feature</text>
+<text x="517" y="628" font-size="16" fill="#1F2328" text-anchor="middle" font-weight="700">Same changes, new hashes</text>
+<text x="32" y="42" font-size="22" fill="#1F2328" text-anchor="start" font-weight="700">Rebase</text>
+<text x="57" y="756" font-size="15" fill="#1F2328" text-anchor="start">Main</text>
+<text x="143" y="756" font-size="15" fill="#1F2328" text-anchor="start">Feature</text>
+<text x="255" y="756" font-size="15" fill="#1F2328" text-anchor="start">Old commits</text>
+<text x="44" y="714" font-size="15" fill="#1F2328" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">git switch feature &amp;&amp; git rebase main</text>
+</svg>

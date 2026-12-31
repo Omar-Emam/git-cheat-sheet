@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 975 615" width="975" height="615" role="img" aria-label="Bisect: binary search for a bug" font-family="-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif">
+<title>Bisect: binary search for a bug</title><rect x="1" y="1" width="973" height="613" rx="14" fill="#fff" stroke="#D0D7DE" stroke-width="2"/>
+<path d="M75 182L843 182" fill="none" stroke="#C9D1D9" stroke-width="6" stroke-linecap="round"/>
+<path d="M75 297L843 297" fill="none" stroke="#C9D1D9" stroke-width="6" stroke-linecap="round"/>
+<path d="M75 411L843 411" fill="none" stroke="#C9D1D9" stroke-width="6" stroke-linecap="round"/>
+<circle cx="75" cy="182" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="171" cy="182" r="17" fill="#fff" stroke="#8A939E" stroke-width="3" stroke-dasharray="5 4"/>
+<circle cx="267" cy="182" r="17" fill="#fff" stroke="#8A939E" stroke-width="3" stroke-dasharray="5 4"/>
+<circle cx="363" cy="182" r="17" fill="#fff" stroke="#8A939E" stroke-width="3" stroke-dasharray="5 4"/>
+<circle cx="459" cy="182" r="17" fill="#8A939E" stroke="#8A939E" stroke-width="3"/>
+<circle cx="555" cy="182" r="17" fill="#fff" stroke="#8A939E" stroke-width="3" stroke-dasharray="5 4"/>
+<circle cx="651" cy="182" r="17" fill="#fff" stroke="#8A939E" stroke-width="3" stroke-dasharray="5 4"/>
+<circle cx="747" cy="182" r="17" fill="#fff" stroke="#8A939E" stroke-width="3" stroke-dasharray="5 4"/>
+<circle cx="843" cy="182" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="75" cy="297" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="171" cy="297" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="267" cy="297" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="363" cy="297" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="459" cy="297" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="555" cy="297" r="17" fill="#fff" stroke="#8A939E" stroke-width="3" stroke-dasharray="5 4"/>
+<circle cx="651" cy="297" r="17" fill="#8A939E" stroke="#8A939E" stroke-width="3"/>
+<circle cx="747" cy="297" r="17" fill="#fff" stroke="#8A939E" stroke-width="3" stroke-dasharray="5 4"/>
+<circle cx="843" cy="297" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="75" cy="411" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="171" cy="411" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="267" cy="411" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="363" cy="411" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="459" cy="411" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="555" cy="411" r="17" fill="#8A939E" stroke="#8A939E" stroke-width="3"/>
+<circle cx="651" cy="411" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="747" cy="411" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="843" cy="411" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="40" cy="584" r="9" fill="#2A9347"/>
+<circle cx="126" cy="584" r="9" fill="#D7191C"/>
+<circle cx="203" cy="584" r="9" fill="#8A939E"/>
+<rect x="28" y="523" width="919" height="36" rx="7" fill="#F6F8FA" stroke="#D0D7DE"/>
+<text x="75" y="187" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<text x="171" y="187" font-size="14" fill="#8A939E" text-anchor="middle" font-weight="700">2</text>
+<text x="267" y="187" font-size="14" fill="#8A939E" text-anchor="middle" font-weight="700">3</text>
+<text x="363" y="187" font-size="14" fill="#8A939E" text-anchor="middle" font-weight="700">4</text>
+<text x="459" y="187" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">5</text>
+<text x="555" y="187" font-size="14" fill="#8A939E" text-anchor="middle" font-weight="700">6</text>
+<text x="651" y="187" font-size="14" fill="#8A939E" text-anchor="middle" font-weight="700">7</text>
+<text x="747" y="187" font-size="14" fill="#8A939E" text-anchor="middle" font-weight="700">8</text>
+<text x="843" y="187" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">9</text>
+<text x="459" y="154" font-size="15" fill="#1F2328" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">test this</text>
+<text x="75" y="302" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<text x="171" y="302" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+<text x="267" y="302" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+<text x="363" y="302" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">4</text>
+<text x="459" y="302" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">5</text>
+<text x="555" y="302" font-size="14" fill="#8A939E" text-anchor="middle" font-weight="700">6</text>
+<text x="651" y="302" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">7</text>
+<text x="747" y="302" font-size="14" fill="#8A939E" text-anchor="middle" font-weight="700">8</text>
+<text x="843" y="302" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">9</text>
+<text x="651" y="269" font-size="15" fill="#1F2328" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">test this</text>
+<text x="75" y="416" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<text x="171" y="416" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+<text x="267" y="416" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+<text x="363" y="416" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">4</text>
+<text x="459" y="416" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">5</text>
+<text x="555" y="416" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">6</text>
+<text x="651" y="416" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">7</text>
+<text x="747" y="416" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">8</text>
+<text x="843" y="416" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">9</text>
+<text x="555" y="383" font-size="15" fill="#1F2328" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">test this</text>
+<text x="58" y="463" font-size="16" fill="#1F2328" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Commit 5 is good and 6 is bad, so commit 6 introduced the bug.</text>
+<text x="32" y="42" font-size="22" fill="#1F2328" text-anchor="start" font-weight="700">Bisect: binary search for a bug</text>
+<text x="57" y="589" font-size="15" fill="#1F2328" text-anchor="start">Good</text>
+<text x="143" y="589" font-size="15" fill="#1F2328" text-anchor="start">Bad</text>
+<text x="220" y="589" font-size="15" fill="#1F2328" text-anchor="start">Not tested</text>
+<text x="44" y="547" font-size="15" fill="#1F2328" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">git bisect start HEAD v1.0 &amp;&amp; git bisect run npm test</text>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 937 824" width="937" height="824" role="img" aria-label="git pull: merge or rebase" font-family="-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif">
+<title>git pull: merge or rebase</title><rect x="1" y="1" width="935" height="822" rx="14" fill="#fff" stroke="#D0D7DE" stroke-width="2"/>
+<path d="M75 182L363 182" fill="none" stroke="#D7191C" stroke-width="6" stroke-linecap="round"/>
+<path d="M171 182C219 182 219 262 267 262L363 262" fill="none" stroke="#2A9347" stroke-width="6" stroke-linecap="round"/>
+<path d="M75 420L363 420" fill="none" stroke="#D7191C" stroke-width="6" stroke-linecap="round"/>
+<path d="M171 420C219 420 219 499 267 499L363 499" fill="none" stroke="#2A9347" stroke-width="6" stroke-linecap="round"/>
+<path d="M363 420C411 420 411 499 459 499" fill="none" stroke="#D7191C" stroke-width="6" stroke-linecap="round"/>
+<path d="M363 499L459 499" fill="none" stroke="#2A9347" stroke-width="6" stroke-linecap="round"/>
+<path d="M75 658L363 658" fill="none" stroke="#D7191C" stroke-width="6" stroke-linecap="round"/>
+<path d="M363 658C411 658 411 737 459 737L555 737" fill="none" stroke="#2A9347" stroke-width="6" stroke-linecap="round"/>
+<circle cx="75" cy="182" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="171" cy="182" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="267" cy="182" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="363" cy="182" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="267" cy="262" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="363" cy="262" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<path d="M380 182L444.0 182.4" stroke="#D7191C" stroke-width="5" fill="none"/><path d="M455.0 182.4L444.0 175.9L444.0 188.9Z" fill="#D7191C"/>
+<rect x="459" y="164" width="129" height="36" rx="7" fill="#D7191C"/>
+<path d="M380 262L444.0 261.6" stroke="#2A9347" stroke-width="5" fill="none"/><path d="M455.0 261.6L444.0 255.1L444.0 268.1Z" fill="#2A9347"/>
+<rect x="459" y="244" width="65" height="36" rx="7" fill="#2A9347"/>
+<circle cx="75" cy="420" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="171" cy="420" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="267" cy="420" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="363" cy="420" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="267" cy="499" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="363" cy="499" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="459" cy="499" r="17" fill="#6F35A5" stroke="#6F35A5" stroke-width="3"/>
+<path d="M476 499L540.0 499.2" stroke="#2A9347" stroke-width="5" fill="none"/><path d="M551.0 499.2L540.0 492.7L540.0 505.7Z" fill="#2A9347"/>
+<rect x="555" y="481" width="65" height="36" rx="7" fill="#2A9347"/>
+<path d="M380 420L444.0 420.0" stroke="#D7191C" stroke-width="5" fill="none"/><path d="M455.0 420.0L444.0 413.5L444.0 426.5Z" fill="#D7191C"/>
+<rect x="459" y="402" width="129" height="36" rx="7" fill="#D7191C"/>
+<circle cx="75" cy="658" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="171" cy="658" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="267" cy="658" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="363" cy="658" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="459" cy="737" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="555" cy="737" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<path d="M572 737L636.0 736.8" stroke="#2A9347" stroke-width="5" fill="none"/><path d="M647.0 736.8L636.0 730.3L636.0 743.3Z" fill="#2A9347"/>
+<rect x="651" y="719" width="65" height="36" rx="7" fill="#2A9347"/>
+<path d="M380 658L444.0 657.6" stroke="#D7191C" stroke-width="5" fill="none"/><path d="M455.0 657.6L444.0 651.1L444.0 664.1Z" fill="#D7191C"/>
+<rect x="459" y="640" width="129" height="36" rx="7" fill="#D7191C"/>
+<circle cx="40" cy="793" r="9" fill="#D7191C"/>
+<circle cx="186" cy="793" r="9" fill="#2A9347"/>
+<circle cx="392" cy="793" r="9" fill="#6F35A5"/>
+<text x="32" y="103" font-size="17" fill="#57606A" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">You and the remote both have new commits</text>
+<text x="75" y="187" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<text x="171" y="187" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<text x="267" y="187" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">C</text>
+<text x="363" y="187" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">D</text>
+<text x="267" y="267" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">X</text>
+<text x="363" y="267" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">Y</text>
+<text x="524" y="187" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">origin/main</text>
+<text x="491" y="267" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">main</text>
+<text x="32" y="350" font-size="17" fill="#57606A" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">git pull --no-rebase</text>
+<text x="75" y="425" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<text x="171" y="425" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<text x="267" y="425" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">C</text>
+<text x="363" y="425" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">D</text>
+<text x="267" y="504" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">X</text>
+<text x="363" y="504" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">Y</text>
+<text x="459" y="504" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">M</text>
+<text x="587" y="504" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">main</text>
+<text x="524" y="425" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">origin/main</text>
+<text x="32" y="587" font-size="17" fill="#57606A" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">git pull --rebase</text>
+<text x="75" y="663" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<text x="171" y="663" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<text x="267" y="663" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">C</text>
+<text x="363" y="663" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">D</text>
+<text x="459" y="742" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">X&#x27;</text>
+<text x="555" y="742" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">Y&#x27;</text>
+<text x="683" y="742" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">main</text>
+<text x="524" y="663" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">origin/main</text>
+<text x="32" y="42" font-size="22" fill="#1F2328" text-anchor="start" font-weight="700">git pull: merge or rebase</text>
+<text x="57" y="798" font-size="15" fill="#1F2328" text-anchor="start">origin/main</text>
+<text x="203" y="798" font-size="15" fill="#1F2328" text-anchor="start">Your local commits</text>
+<text x="409" y="798" font-size="15" fill="#1F2328" text-anchor="start">Merge commit</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1052 578" width="1052" height="578" role="img" aria-label="Stash: switch tasks without committing" font-family="-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif">
+<title>Stash: switch tasks without committing</title><rect x="1" y="1" width="1050" height="576" rx="14" fill="#fff" stroke="#D0D7DE" stroke-width="2"/>
+<path d="M75 200L843 200" fill="none" stroke="#2A9347" stroke-width="6" stroke-linecap="round"/>
+<path d="M267 200C315 200 315 306 363 306L651 306C699 306 699 200 747 200" fill="none" stroke="#6F35A5" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 11"/>
+<path d="M401 394L613 394" fill="none" stroke="#1580C0" stroke-width="6" stroke-linecap="round"/>
+<circle cx="75" cy="200" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="171" cy="200" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="843" cy="200" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="267" cy="200" r="17" fill="#6F35A5" stroke="#6F35A5" stroke-width="3"/>
+<circle cx="747" cy="200" r="17" fill="#6F35A5" stroke="#6F35A5" stroke-width="3"/>
+<circle cx="507" cy="306" r="17" fill="#6F35A5" stroke="#6F35A5" stroke-width="3"/>
+<circle cx="401" cy="394" r="17" fill="#1580C0" stroke="#1580C0" stroke-width="3"/>
+<circle cx="613" cy="394" r="17" fill="#1580C0" stroke="#1580C0" stroke-width="3"/>
+<path d="M860 200L885.6 200.0" stroke="#2A9347" stroke-width="5" fill="none"/><path d="M896.6 200.0L885.6 193.5L885.6 206.5Z" fill="#2A9347"/>
+<rect x="901" y="182" width="92" height="36" rx="7" fill="#2A9347"/>
+<path d="M267 131L267.0 167.0" stroke="#6F35A5" stroke-width="3" fill="none"/><path d="M267.0 178.0L273.5 167.0L260.5 167.0Z" fill="#6F35A5"/>
+<rect x="196" y="93" width="143" height="38" rx="8" fill="#EEE4F8" stroke="#6F35A5" stroke-width="1.8"/>
+<path d="M747 131L747.0 167.0" stroke="#6F35A5" stroke-width="3" fill="none"/><path d="M747.0 178.0L753.5 167.0L740.5 167.0Z" fill="#6F35A5"/>
+<rect x="671" y="93" width="152" height="38" rx="8" fill="#EEE4F8" stroke="#6F35A5" stroke-width="1.8"/>
+<path d="M507 463L507.0 426.6" stroke="#1580C0" stroke-width="3" fill="none"/><path d="M507.0 415.6L500.5 426.6L513.5 426.6Z" fill="#1580C0"/>
+<rect x="328" y="463" width="359" height="38" rx="8" fill="#E2F0FB" stroke="#1580C0" stroke-width="1.8"/>
+<circle cx="40" cy="547" r="9" fill="#2A9347"/>
+<circle cx="152" cy="547" r="9" fill="#1580C0"/>
+<circle cx="255" cy="547" r="9" fill="#6F35A5"/>
+<text x="267" y="205" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">W</text>
+<text x="747" y="205" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">W</text>
+<text x="507" y="311" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">S</text>
+<text x="947" y="205" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">feature</text>
+<text x="267" y="118" font-size="16" fill="#1F2328" text-anchor="middle" font-weight="700">git stash -u</text>
+<text x="747" y="118" font-size="16" fill="#1F2328" text-anchor="middle" font-weight="700">git stash pop</text>
+<text x="507" y="488" font-size="16" fill="#1F2328" text-anchor="middle" font-weight="700">Do the urgent fix on another branch</text>
+<text x="507" y="279" font-size="15" fill="#6F35A5" text-anchor="middle" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">stash@{0}</text>
+<text x="32" y="42" font-size="22" fill="#1F2328" text-anchor="start" font-weight="700">Stash: switch tasks without committing</text>
+<text x="57" y="552" font-size="15" fill="#1F2328" text-anchor="start">Feature</text>
+<text x="169" y="552" font-size="15" fill="#1F2328" text-anchor="start">Hotfix</text>
+<text x="272" y="552" font-size="15" fill="#1F2328" text-anchor="start">Stash</text>
+</svg>

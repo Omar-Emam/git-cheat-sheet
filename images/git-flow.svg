@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1417 728" width="1417" height="728" role="img" aria-label="Git Flow" font-family="-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif">
+<title>Git Flow</title><rect x="1" y="1" width="1415" height="726" rx="14" fill="#fff" stroke="#D0D7DE" stroke-width="2"/>
+<path d="M75 288L1131 288" fill="none" stroke="#D7191C" stroke-width="6" stroke-linecap="round"/>
+<path d="M75 288C123 288 123 464 171 464L1179 464" fill="none" stroke="#EE7D11" stroke-width="6" stroke-linecap="round"/>
+<path d="M171 464C219 464 219 552 267 552L363 552C411 552 411 464 459 464" fill="none" stroke="#2A9347" stroke-width="6" stroke-linecap="round"/>
+<path d="M555 464C603 464 603 552 651 552L843 552C915 552 915 464 987 464" fill="none" stroke="#0B8F9C" stroke-width="6" stroke-linecap="round"/>
+<path d="M555 464C603 464 603 376 651 376L747 376C795 376 795 288 843 288" fill="none" stroke="#6F35A5" stroke-width="6" stroke-linecap="round"/>
+<path d="M747 376C809 376 809 464 872 464" fill="none" stroke="#6F35A5" stroke-width="6" stroke-linecap="round"/>
+<path d="M843 288C891 288 891 200 939 200L1035 200C1083 200 1083 288 1131 288" fill="none" stroke="#1580C0" stroke-width="6" stroke-linecap="round"/>
+<path d="M1035 200C1107 200 1107 464 1179 464" fill="none" stroke="#1580C0" stroke-width="6" stroke-linecap="round"/>
+<circle cx="75" cy="288" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="843" cy="288" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="1131" cy="288" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="171" cy="464" r="17" fill="#EE7D11" stroke="#EE7D11" stroke-width="3"/>
+<circle cx="459" cy="464" r="17" fill="#EE7D11" stroke="#EE7D11" stroke-width="3"/>
+<circle cx="555" cy="464" r="17" fill="#EE7D11" stroke="#EE7D11" stroke-width="3"/>
+<circle cx="872" cy="464" r="17" fill="#EE7D11" stroke="#EE7D11" stroke-width="3"/>
+<circle cx="987" cy="464" r="17" fill="#EE7D11" stroke="#EE7D11" stroke-width="3"/>
+<circle cx="1179" cy="464" r="17" fill="#EE7D11" stroke="#EE7D11" stroke-width="3"/>
+<circle cx="267" cy="552" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="363" cy="552" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="651" cy="552" r="17" fill="#0B8F9C" stroke="#0B8F9C" stroke-width="3"/>
+<circle cx="747" cy="552" r="17" fill="#0B8F9C" stroke="#0B8F9C" stroke-width="3"/>
+<circle cx="843" cy="552" r="17" fill="#0B8F9C" stroke="#0B8F9C" stroke-width="3"/>
+<circle cx="651" cy="376" r="17" fill="#6F35A5" stroke="#6F35A5" stroke-width="3"/>
+<circle cx="747" cy="376" r="17" fill="#6F35A5" stroke="#6F35A5" stroke-width="3"/>
+<circle cx="939" cy="200" r="17" fill="#1580C0" stroke="#1580C0" stroke-width="3"/>
+<circle cx="1035" cy="200" r="17" fill="#1580C0" stroke="#1580C0" stroke-width="3"/>
+<path d="M1148 288L1231.2 288.0" stroke="#D7191C" stroke-width="5" fill="none"/><path d="M1242.2 288.0L1231.2 281.5L1231.2 294.5Z" fill="#D7191C"/>
+<rect x="1246" y="270" width="65" height="36" rx="7" fill="#D7191C"/>
+<path d="M1196 464L1250.4 464.0" stroke="#EE7D11" stroke-width="5" fill="none"/><path d="M1261.4 464.0L1250.4 457.5L1250.4 470.5Z" fill="#EE7D11"/>
+<rect x="1265" y="446" width="92" height="36" rx="7" fill="#EE7D11"/>
+<path d="M161 219L161.4 255.0" stroke="#D7191C" stroke-width="3" fill="none"/><path d="M161.4 266.0L167.9 255.0L154.9 255.0Z" fill="#D7191C"/>
+<rect x="96" y="181" width="265" height="38" rx="8" fill="#FFE3E3" stroke="#D7191C" stroke-width="1.8"/>
+<path d="M987 140L987.0 167.0" stroke="#1580C0" stroke-width="3" fill="none"/><path d="M987.0 178.0L993.5 167.0L980.5 167.0Z" fill="#1580C0"/>
+<rect x="840" y="102" width="293" height="38" rx="8" fill="#E2F0FB" stroke="#1580C0" stroke-width="1.8"/>
+<path d="M481 376L618.0 376.0" stroke="#6F35A5" stroke-width="3" fill="none"/><path d="M629.0 376.0L618.0 369.5L618.0 382.5Z" fill="#6F35A5"/>
+<rect x="245" y="357" width="237" height="38" rx="8" fill="#EEE4F8" stroke="#6F35A5" stroke-width="1.8"/>
+<path d="M315 621L315.0 585.0" stroke="#2A9347" stroke-width="3" fill="none"/><path d="M315.0 574.0L308.5 585.0L321.5 585.0Z" fill="#2A9347"/>
+<rect x="258" y="621" width="115" height="38" rx="8" fill="#DDF1DF" stroke="#2A9347" stroke-width="1.8"/>
+<path d="M747 621L747.0 585.0" stroke="#0B8F9C" stroke-width="3" fill="none"/><path d="M747.0 574.0L740.5 585.0L753.5 585.0Z" fill="#0B8F9C"/>
+<rect x="690" y="621" width="115" height="38" rx="8" fill="#D9F3F5" stroke="#0B8F9C" stroke-width="1.8"/>
+<circle cx="40" cy="697" r="9" fill="#D7191C"/>
+<circle cx="126" cy="697" r="9" fill="#EE7D11"/>
+<circle cx="238" cy="697" r="9" fill="#2A9347"/>
+<circle cx="367" cy="697" r="9" fill="#0B8F9C"/>
+<circle cx="496" cy="697" r="9" fill="#6F35A5"/>
+<circle cx="608" cy="697" r="9" fill="#1580C0"/>
+<text x="75" y="262" font-size="14" fill="#1F2328" text-anchor="middle" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">v1.0</text>
+<text x="843" y="262" font-size="14" fill="#1F2328" text-anchor="middle" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">v1.1</text>
+<text x="1131" y="262" font-size="14" fill="#1F2328" text-anchor="middle" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">v1.1.1</text>
+<text x="1279" y="293" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">main</text>
+<text x="1312" y="469" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">develop</text>
+<text x="229" y="206" font-size="16" fill="#1F2328" text-anchor="middle" font-weight="700">Main: production releases</text>
+<text x="987" y="127" font-size="16" fill="#1F2328" text-anchor="middle" font-weight="700">Hotfix: urgent fix from main</text>
+<text x="363" y="382" font-size="16" fill="#1F2328" text-anchor="middle" font-weight="700">Release: final testing</text>
+<text x="315" y="646" font-size="16" fill="#1F2328" text-anchor="middle" font-weight="700">Feature A</text>
+<text x="747" y="646" font-size="16" fill="#1F2328" text-anchor="middle" font-weight="700">Feature B</text>
+<text x="32" y="42" font-size="22" fill="#1F2328" text-anchor="start" font-weight="700">Git Flow</text>
+<text x="57" y="702" font-size="15" fill="#1F2328" text-anchor="start">Main</text>
+<text x="143" y="702" font-size="15" fill="#1F2328" text-anchor="start">Develop</text>
+<text x="255" y="702" font-size="15" fill="#1F2328" text-anchor="start">Feature A</text>
+<text x="384" y="702" font-size="15" fill="#1F2328" text-anchor="start">Feature B</text>
+<text x="513" y="702" font-size="15" fill="#1F2328" text-anchor="start">Release</text>
+<text x="625" y="702" font-size="15" fill="#1F2328" text-anchor="start">Hotfix</text>
+</svg>

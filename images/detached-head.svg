@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 879 554" width="879" height="554" role="img" aria-label="Detached HEAD" font-family="-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif">
+<title>Detached HEAD</title><rect x="1" y="1" width="877" height="552" rx="14" fill="#fff" stroke="#D0D7DE" stroke-width="2"/>
+<path d="M75 200L363 200" fill="none" stroke="#D7191C" stroke-width="6" stroke-linecap="round"/>
+<path d="M171 200C219 200 219 297 267 297L363 297" fill="none" stroke="#8A939E" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 11"/>
+<circle cx="75" cy="200" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="171" cy="200" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="267" cy="200" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="363" cy="200" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="267" cy="297" r="17" fill="#fff" stroke="#8A939E" stroke-width="3" stroke-dasharray="5 4"/>
+<circle cx="363" cy="297" r="17" fill="#fff" stroke="#8A939E" stroke-width="3" stroke-dasharray="5 4"/>
+<path d="M380 200L444.0 200.0" stroke="#D7191C" stroke-width="5" fill="none"/><path d="M455.0 200.0L444.0 193.5L444.0 206.5Z" fill="#D7191C"/>
+<rect x="459" y="182" width="65" height="36" rx="7" fill="#D7191C"/>
+<rect x="334" y="331" width="57" height="28" rx="6" fill="#8A939E"/>
+<path d="M363 331L363.0 327.8" stroke="#8A939E" stroke-width="3" fill="none"/><path d="M363.0 316.8L356.5 327.8L369.5 327.8Z" fill="#8A939E"/>
+<path d="M380 297L501.6 296.8" stroke="#2A9347" stroke-width="5" fill="none"/><path d="M512.6 296.8L501.6 290.3L501.6 303.3Z" fill="#2A9347"/>
+<rect x="517" y="279" width="92" height="36" rx="7" fill="#2A9347"/>
+<path d="M171 131L171.0 167.0" stroke="#8A939E" stroke-width="3" fill="none"/><path d="M171.0 178.0L177.5 167.0L164.5 167.0Z" fill="#8A939E"/>
+<rect x="57" y="93" width="227" height="38" rx="8" fill="#EEF0F3" stroke="#8A939E" stroke-width="1.8"/>
+<path d="M555 375L555.0 347.4" stroke="#2A9347" stroke-width="3" fill="none"/><path d="M555.0 336.4L548.5 347.4L561.5 347.4Z" fill="#2A9347"/>
+<rect x="390" y="375" width="368" height="38" rx="8" fill="#DDF1DF" stroke="#2A9347" stroke-width="1.8"/>
+<circle cx="40" cy="523" r="9" fill="#D7191C"/>
+<circle cx="126" cy="523" r="9" fill="#8A939E"/>
+<circle cx="350" cy="523" r="9" fill="#2A9347"/>
+<rect x="28" y="462" width="823" height="36" rx="7" fill="#F6F8FA" stroke="#D0D7DE"/>
+<text x="75" y="205" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<text x="171" y="205" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<text x="267" y="205" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">C</text>
+<text x="363" y="205" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">D</text>
+<text x="267" y="302" font-size="14" fill="#8A939E" text-anchor="middle" font-weight="700">X</text>
+<text x="363" y="302" font-size="14" fill="#8A939E" text-anchor="middle" font-weight="700">Y</text>
+<text x="491" y="205" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">main</text>
+<text x="363" y="350" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">HEAD</text>
+<text x="563" y="302" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">my-work</text>
+<text x="171" y="118" font-size="16" fill="#1F2328" text-anchor="middle" font-weight="700">git switch --detach B</text>
+<text x="574" y="400" font-size="16" fill="#1F2328" text-anchor="middle" font-weight="700">Create a branch here to keep X and Y</text>
+<text x="32" y="42" font-size="22" fill="#1F2328" text-anchor="start" font-weight="700">Detached HEAD</text>
+<text x="57" y="528" font-size="15" fill="#1F2328" text-anchor="start">Main</text>
+<text x="143" y="528" font-size="15" fill="#1F2328" text-anchor="start">Commits on no branch</text>
+<text x="367" y="528" font-size="15" fill="#1F2328" text-anchor="start">Saved on a new branch</text>
+<text x="44" y="486" font-size="15" fill="#1F2328" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">git switch -c my-work</text>
+</svg>

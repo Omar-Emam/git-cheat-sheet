@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 937 580" width="937" height="580" role="img" aria-label="Recover Lost Commits with the Reflog" font-family="-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif">
+<title>Recover Lost Commits with the Reflog</title><rect x="1" y="1" width="935" height="578" rx="14" fill="#fff" stroke="#D0D7DE" stroke-width="2"/>
+<path d="M75 200L267 200" fill="none" stroke="#D7191C" stroke-width="6" stroke-linecap="round"/>
+<path d="M267 200L459 200" fill="none" stroke="#8A939E" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 11"/>
+<circle cx="75" cy="200" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="171" cy="200" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="267" cy="200" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="363" cy="200" r="17" fill="#fff" stroke="#8A939E" stroke-width="3" stroke-dasharray="5 4"/>
+<circle cx="459" cy="200" r="17" fill="#fff" stroke="#8A939E" stroke-width="3" stroke-dasharray="5 4"/>
+<rect x="238" y="138" width="57" height="28" rx="6" fill="#D7191C"/>
+<path d="M267 166L267.0 169.0" stroke="#D7191C" stroke-width="3" fill="none"/><path d="M267.0 180.0L273.5 169.0L260.5 169.0Z" fill="#D7191C"/>
+<path d="M476 200L578.4 200.0" stroke="#2A9347" stroke-width="5" fill="none"/><path d="M589.4 200.0L578.4 193.5L578.4 206.5Z" fill="#2A9347"/>
+<rect x="593" y="182" width="111" height="36" rx="7" fill="#2A9347"/>
+<path d="M267 313L267.0 233.0" stroke="#D7191C" stroke-width="3" fill="none"/><path d="M267.0 222.0L260.5 233.0L273.5 233.0Z" fill="#D7191C"/>
+<rect x="58" y="313" width="284" height="38" rx="8" fill="#FFE3E3" stroke="#D7191C" stroke-width="1.8"/>
+<path d="M459 313L459.0 233.0" stroke="#2A9347" stroke-width="3" fill="none"/><path d="M459.0 222.0L452.5 233.0L465.5 233.0Z" fill="#2A9347"/>
+<rect x="390" y="313" width="331" height="38" rx="8" fill="#DDF1DF" stroke="#2A9347" stroke-width="1.8"/>
+<rect x="113" y="401" width="538" height="38" rx="8" fill="#EEF0F3" stroke="#8A939E" stroke-width="1.8"/>
+<circle cx="40" cy="549" r="9" fill="#D7191C"/>
+<circle cx="126" cy="549" r="9" fill="#8A939E"/>
+<circle cx="375" cy="549" r="9" fill="#2A9347"/>
+<rect x="28" y="488" width="881" height="36" rx="7" fill="#F6F8FA" stroke="#D0D7DE"/>
+<text x="75" y="205" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<text x="171" y="205" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<text x="267" y="205" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">C</text>
+<text x="363" y="205" font-size="14" fill="#8A939E" text-anchor="middle" font-weight="700">D</text>
+<text x="459" y="205" font-size="14" fill="#8A939E" text-anchor="middle" font-weight="700">E</text>
+<text x="267" y="157" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">main</text>
+<text x="649" y="205" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">recovered</text>
+<text x="200" y="338" font-size="16" fill="#1F2328" text-anchor="middle" font-weight="700">HEAD@{0}: reset, moved to C</text>
+<text x="555" y="338" font-size="16" fill="#1F2328" text-anchor="middle" font-weight="700">HEAD@{1}: before the reset, at E</text>
+<text x="382" y="426" font-size="16" fill="#1F2328" text-anchor="middle" font-weight="700">Git keeps unreachable commits for a while, so act soon</text>
+<text x="32" y="42" font-size="22" fill="#1F2328" text-anchor="start" font-weight="700">Recover Lost Commits with the Reflog</text>
+<text x="57" y="554" font-size="15" fill="#1F2328" text-anchor="start">Main</text>
+<text x="143" y="554" font-size="15" fill="#1F2328" text-anchor="start">Lost after reset --hard</text>
+<text x="392" y="554" font-size="15" fill="#1F2328" text-anchor="start">Recovered</text>
+<text x="44" y="512" font-size="15" fill="#1F2328" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">git reflog &amp;&amp; git branch recovered HEAD@{1}</text>
+</svg>

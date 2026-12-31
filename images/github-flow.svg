@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1167 508" width="1167" height="508" role="img" aria-label="GitHub Flow" font-family="-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif">
+<title>GitHub Flow</title><rect x="1" y="1" width="1165" height="506" rx="14" fill="#fff" stroke="#D0D7DE" stroke-width="2"/>
+<path d="M75 200L843 200" fill="none" stroke="#D7191C" stroke-width="6" stroke-linecap="round"/>
+<path d="M171 200C219 200 219 288 267 288L459 288C507 288 507 200 555 200" fill="none" stroke="#2A9347" stroke-width="6" stroke-linecap="round"/>
+<path d="M555 200C603 200 603 288 651 288L747 288C795 288 795 200 843 200" fill="none" stroke="#1580C0" stroke-width="6" stroke-linecap="round"/>
+<circle cx="75" cy="200" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="171" cy="200" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="555" cy="200" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="843" cy="200" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="267" cy="288" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="363" cy="288" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="459" cy="288" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="651" cy="288" r="17" fill="#1580C0" stroke="#1580C0" stroke-width="3"/>
+<circle cx="747" cy="288" r="17" fill="#1580C0" stroke="#1580C0" stroke-width="3"/>
+<path d="M860 200L962.4 200.0" stroke="#D7191C" stroke-width="5" fill="none"/><path d="M973.4 200.0L962.4 193.5L962.4 206.5Z" fill="#D7191C"/>
+<rect x="977" y="182" width="65" height="36" rx="7" fill="#D7191C"/>
+<path d="M171 131L171.0 167.0" stroke="#D7191C" stroke-width="3" fill="none"/><path d="M171.0 178.0L177.5 167.0L164.5 167.0Z" fill="#D7191C"/>
+<rect x="67" y="93" width="209" height="38" rx="8" fill="#FFE3E3" stroke="#D7191C" stroke-width="1.8"/>
+<path d="M267 366L267.0 321.0" stroke="#2A9347" stroke-width="3" fill="none"/><path d="M267.0 310.0L260.5 321.0L273.5 321.0Z" fill="#2A9347"/>
+<rect x="187" y="366" width="199" height="38" rx="8" fill="#DDF1DF" stroke="#2A9347" stroke-width="1.8"/>
+<path d="M459 356L459.0 321.0" stroke="#2A9347" stroke-width="3" fill="none"/><path d="M459.0 310.0L452.5 321.0L465.5 321.0Z" fill="#2A9347"/>
+<rect x="412" y="356" width="171" height="58" rx="8" fill="#DDF1DF" stroke="#2A9347" stroke-width="1.8"/>
+<path d="M555 131L555.0 167.0" stroke="#D7191C" stroke-width="3" fill="none"/><path d="M555.0 178.0L561.5 167.0L548.5 167.0Z" fill="#D7191C"/>
+<rect x="451" y="93" width="209" height="38" rx="8" fill="#FFE3E3" stroke="#D7191C" stroke-width="1.8"/>
+<path d="M699 366L699.0 321.0" stroke="#1580C0" stroke-width="3" fill="none"/><path d="M699.0 310.0L692.5 321.0L705.5 321.0Z" fill="#1580C0"/>
+<rect x="623" y="366" width="190" height="38" rx="8" fill="#E2F0FB" stroke="#1580C0" stroke-width="1.8"/>
+<circle cx="40" cy="477" r="9" fill="#D7191C"/>
+<circle cx="126" cy="477" r="9" fill="#2A9347"/>
+<circle cx="238" cy="477" r="9" fill="#1580C0"/>
+<text x="1010" y="205" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">main</text>
+<text x="171" y="118" font-size="16" fill="#1F2328" text-anchor="middle" font-weight="700">1. Branch from main</text>
+<text x="286" y="391" font-size="16" fill="#1F2328" text-anchor="middle" font-weight="700">2. Commit and push</text>
+<text x="497" y="381" font-size="16" fill="#1F2328" text-anchor="middle" font-weight="700">3. Pull request</text>
+<text x="497" y="401" font-size="16" fill="#1F2328" text-anchor="middle" font-weight="700">and review</text>
+<text x="555" y="118" font-size="16" fill="#1F2328" text-anchor="middle" font-weight="700">4. Merge and deploy</text>
+<text x="718" y="391" font-size="16" fill="#1F2328" text-anchor="middle" font-weight="700">Next small branch</text>
+<text x="32" y="42" font-size="22" fill="#1F2328" text-anchor="start" font-weight="700">GitHub Flow</text>
+<text x="57" y="482" font-size="15" fill="#1F2328" text-anchor="start">Main</text>
+<text x="143" y="482" font-size="15" fill="#1F2328" text-anchor="start">Feature</text>
+<text x="255" y="482" font-size="15" fill="#1F2328" text-anchor="start">Fix</text>
+</svg>

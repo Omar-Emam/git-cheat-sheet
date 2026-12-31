@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 879 923" width="879" height="923" role="img" aria-label="Rebase --onto" font-family="-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif">
+<title>Rebase --onto</title><rect x="1" y="1" width="877" height="921" rx="14" fill="#fff" stroke="#D0D7DE" stroke-width="2"/>
+<path d="M75 191L267 191" fill="none" stroke="#D7191C" stroke-width="6" stroke-linecap="round"/>
+<path d="M75 191C123 191 123 270 171 270L363 270" fill="none" stroke="#EE7D11" stroke-width="6" stroke-linecap="round"/>
+<path d="M363 270C411 270 411 350 459 350L555 350" fill="none" stroke="#2A9347" stroke-width="6" stroke-linecap="round"/>
+<path d="M75 605L267 605" fill="none" stroke="#D7191C" stroke-width="6" stroke-linecap="round"/>
+<path d="M75 605C123 605 123 684 171 684L363 684" fill="none" stroke="#EE7D11" stroke-width="6" stroke-linecap="round"/>
+<path d="M267 605C315 605 315 526 363 526L459 526" fill="none" stroke="#2A9347" stroke-width="6" stroke-linecap="round"/>
+<path d="M363 684C411 684 411 772 459 772L555 772" fill="none" stroke="#8A939E" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 11"/>
+<circle cx="75" cy="191" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="267" cy="191" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="171" cy="270" r="17" fill="#EE7D11" stroke="#EE7D11" stroke-width="3"/>
+<circle cx="363" cy="270" r="17" fill="#EE7D11" stroke="#EE7D11" stroke-width="3"/>
+<circle cx="459" cy="350" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="555" cy="350" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<path d="M284 191L348.0 191.2" stroke="#D7191C" stroke-width="5" fill="none"/><path d="M359.0 191.2L348.0 184.7L348.0 197.7Z" fill="#D7191C"/>
+<rect x="363" y="173" width="65" height="36" rx="7" fill="#D7191C"/>
+<path d="M380 270L444.0 270.4" stroke="#EE7D11" stroke-width="5" fill="none"/><path d="M455.0 270.4L444.0 263.9L444.0 276.9Z" fill="#EE7D11"/>
+<rect x="459" y="252" width="92" height="36" rx="7" fill="#EE7D11"/>
+<path d="M572 350L636.0 349.6" stroke="#2A9347" stroke-width="5" fill="none"/><path d="M647.0 349.6L636.0 343.1L636.0 356.1Z" fill="#2A9347"/>
+<rect x="651" y="332" width="92" height="36" rx="7" fill="#2A9347"/>
+<circle cx="75" cy="605" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="267" cy="605" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="171" cy="684" r="17" fill="#EE7D11" stroke="#EE7D11" stroke-width="3"/>
+<circle cx="363" cy="684" r="17" fill="#EE7D11" stroke="#EE7D11" stroke-width="3"/>
+<circle cx="363" cy="526" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="459" cy="526" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="459" cy="772" r="17" fill="#fff" stroke="#8A939E" stroke-width="3" stroke-dasharray="5 4"/>
+<circle cx="555" cy="772" r="17" fill="#fff" stroke="#8A939E" stroke-width="3" stroke-dasharray="5 4"/>
+<path d="M284 605L348.0 604.8" stroke="#D7191C" stroke-width="5" fill="none"/><path d="M359.0 604.8L348.0 598.3L348.0 611.3Z" fill="#D7191C"/>
+<rect x="363" y="587" width="65" height="36" rx="7" fill="#D7191C"/>
+<path d="M476 526L540.0 525.6" stroke="#2A9347" stroke-width="5" fill="none"/><path d="M551.0 525.6L540.0 519.1L540.0 532.1Z" fill="#2A9347"/>
+<rect x="555" y="508" width="92" height="36" rx="7" fill="#2A9347"/>
+<path d="M380 684L444.0 684.0" stroke="#EE7D11" stroke-width="5" fill="none"/><path d="M455.0 684.0L444.0 677.5L444.0 690.5Z" fill="#EE7D11"/>
+<rect x="459" y="666" width="92" height="36" rx="7" fill="#EE7D11"/>
+<circle cx="40" cy="892" r="9" fill="#D7191C"/>
+<circle cx="126" cy="892" r="9" fill="#EE7D11"/>
+<circle cx="238" cy="892" r="9" fill="#2A9347"/>
+<circle cx="350" cy="892" r="9" fill="#8A939E"/>
+<rect x="28" y="831" width="823" height="36" rx="7" fill="#F6F8FA" stroke="#D0D7DE"/>
+<text x="32" y="103" font-size="17" fill="#57606A" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Before: feature was started from develop</text>
+<text x="459" y="355" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">X</text>
+<text x="555" y="355" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">Y</text>
+<text x="395" y="196" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">main</text>
+<text x="505" y="275" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">develop</text>
+<text x="697" y="355" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">feature</text>
+<text x="32" y="438" font-size="17" fill="#57606A" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">After: only the feature commits moved to main</text>
+<text x="363" y="531" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">X&#x27;</text>
+<text x="459" y="531" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">Y&#x27;</text>
+<text x="459" y="777" font-size="14" fill="#8A939E" text-anchor="middle" font-weight="700">X</text>
+<text x="555" y="777" font-size="14" fill="#8A939E" text-anchor="middle" font-weight="700">Y</text>
+<text x="395" y="610" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">main</text>
+<text x="601" y="531" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">feature</text>
+<text x="505" y="689" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">develop</text>
+<text x="32" y="42" font-size="22" fill="#1F2328" text-anchor="start" font-weight="700">Rebase --onto</text>
+<text x="57" y="897" font-size="15" fill="#1F2328" text-anchor="start">Main</text>
+<text x="143" y="897" font-size="15" fill="#1F2328" text-anchor="start">Develop</text>
+<text x="255" y="897" font-size="15" fill="#1F2328" text-anchor="start">Feature</text>
+<text x="367" y="897" font-size="15" fill="#1F2328" text-anchor="start">Old commits</text>
+<text x="44" y="855" font-size="15" fill="#1F2328" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">git rebase --onto main develop feature</text>
+</svg>

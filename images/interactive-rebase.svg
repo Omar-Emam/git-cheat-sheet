@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 571" width="860" height="571" role="img" aria-label="Interactive Rebase: clean up before sharing" font-family="-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif">
+<title>Interactive Rebase: clean up before sharing</title><rect x="1" y="1" width="858" height="569" rx="14" fill="#fff" stroke="#D0D7DE" stroke-width="2"/>
+<path d="M75 200L459 200" fill="none" stroke="#2A9347" stroke-width="6" stroke-linecap="round"/>
+<path d="M75 394L267 394" fill="none" stroke="#2A9347" stroke-width="6" stroke-linecap="round"/>
+<circle cx="75" cy="200" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="171" cy="200" r="17" fill="#6F35A5" stroke="#6F35A5" stroke-width="3"/>
+<circle cx="267" cy="200" r="17" fill="#6F35A5" stroke="#6F35A5" stroke-width="3"/>
+<circle cx="363" cy="200" r="17" fill="#8A939E" stroke="#8A939E" stroke-width="3"/>
+<circle cx="459" cy="200" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<path d="M476 200L540.0 200.0" stroke="#2A9347" stroke-width="5" fill="none"/><path d="M551.0 200.0L540.0 193.5L540.0 206.5Z" fill="#2A9347"/>
+<rect x="555" y="182" width="92" height="36" rx="7" fill="#2A9347"/>
+<circle cx="75" cy="394" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="171" cy="394" r="17" fill="#6F35A5" stroke="#6F35A5" stroke-width="3"/>
+<circle cx="267" cy="394" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<path d="M284 394L348.0 393.6" stroke="#2A9347" stroke-width="5" fill="none"/><path d="M359.0 393.6L348.0 387.1L348.0 400.1Z" fill="#2A9347"/>
+<rect x="363" y="376" width="92" height="36" rx="7" fill="#2A9347"/>
+<circle cx="40" cy="540" r="9" fill="#2A9347"/>
+<circle cx="126" cy="540" r="9" fill="#6F35A5"/>
+<circle cx="246" cy="540" r="9" fill="#8A939E"/>
+<rect x="28" y="479" width="804" height="36" rx="7" fill="#F6F8FA" stroke="#D0D7DE"/>
+<text x="32" y="103" font-size="17" fill="#57606A" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Before</text>
+<text x="75" y="236" font-size="14" fill="#1F2328" text-anchor="middle" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Base</text>
+<text x="171" y="205" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<text x="171" y="236" font-size="14" fill="#1F2328" text-anchor="middle" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Add login</text>
+<text x="267" y="205" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+<text x="267" y="236" font-size="14" fill="#1F2328" text-anchor="middle" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Fix typo</text>
+<text x="363" y="205" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+<text x="363" y="236" font-size="14" fill="#1F2328" text-anchor="middle" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Debug print</text>
+<text x="459" y="205" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">4</text>
+<text x="459" y="236" font-size="14" fill="#1F2328" text-anchor="middle" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Add tests</text>
+<text x="601" y="205" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">feature</text>
+<text x="171" y="172" font-size="15" fill="#57606A" text-anchor="middle" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">pick</text>
+<text x="267" y="172" font-size="15" fill="#57606A" text-anchor="middle" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">fixup</text>
+<text x="363" y="172" font-size="15" fill="#57606A" text-anchor="middle" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">drop</text>
+<text x="459" y="172" font-size="15" fill="#57606A" text-anchor="middle" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">pick</text>
+<text x="32" y="306" font-size="17" fill="#57606A" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">After</text>
+<text x="75" y="430" font-size="14" fill="#1F2328" text-anchor="middle" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Base</text>
+<text x="171" y="399" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">1+2</text>
+<text x="171" y="430" font-size="14" fill="#1F2328" text-anchor="middle" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Add login</text>
+<text x="267" y="399" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">4&#x27;</text>
+<text x="267" y="430" font-size="14" fill="#1F2328" text-anchor="middle" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Add tests</text>
+<text x="409" y="399" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">feature</text>
+<text x="32" y="42" font-size="22" fill="#1F2328" text-anchor="start" font-weight="700">Interactive Rebase: clean up before sharing</text>
+<text x="57" y="545" font-size="15" fill="#1F2328" text-anchor="start">Kept</text>
+<text x="143" y="545" font-size="15" fill="#1F2328" text-anchor="start">Combined</text>
+<text x="263" y="545" font-size="15" fill="#1F2328" text-anchor="start">Removed</text>
+<text x="44" y="503" font-size="15" fill="#1F2328" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">git rebase -i HEAD~4</text>
+</svg>

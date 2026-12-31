@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 937 686" width="937" height="686" role="img" aria-label="Reset: move the branch back" font-family="-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif">
+<title>Reset: move the branch back</title><rect x="1" y="1" width="935" height="684" rx="14" fill="#fff" stroke="#D0D7DE" stroke-width="2"/>
+<path d="M75 200L267 200" fill="none" stroke="#D7191C" stroke-width="6" stroke-linecap="round"/>
+<path d="M267 200L363 200" fill="none" stroke="#8A939E" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 11"/>
+<circle cx="75" cy="200" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="171" cy="200" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="267" cy="200" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="363" cy="200" r="17" fill="#fff" stroke="#8A939E" stroke-width="3" stroke-dasharray="5 4"/>
+<rect x="203" y="138" width="128" height="28" rx="6" fill="#D7191C"/>
+<path d="M267 166L267.0 169.0" stroke="#D7191C" stroke-width="3" fill="none"/><path d="M267.0 180.0L273.5 169.0L260.5 169.0Z" fill="#D7191C"/>
+<rect x="326" y="234" width="75" height="28" rx="6" fill="#8A939E"/>
+<path d="M363 234L363.0 231.0" stroke="#8A939E" stroke-width="3" fill="none"/><path d="M363.0 220.0L356.5 231.0L369.5 231.0Z" fill="#8A939E"/>
+<rect x="37" y="319" width="330" height="56" fill="#F6F8FA" stroke="#D0D7DE"/>
+<rect x="367" y="319" width="240" height="56" fill="#F6F8FA" stroke="#D0D7DE"/>
+<rect x="607" y="319" width="240" height="56" fill="#F6F8FA" stroke="#D0D7DE"/>
+<rect x="37" y="375" width="330" height="56" fill="#F6F8FA" stroke="#D0D7DE"/>
+<rect x="367" y="375" width="240" height="56" fill="#DDF1DF" stroke="#D0D7DE"/>
+<rect x="607" y="375" width="240" height="56" fill="#DDF1DF" stroke="#D0D7DE"/>
+<rect x="37" y="431" width="330" height="56" fill="#F6F8FA" stroke="#D0D7DE"/>
+<rect x="367" y="431" width="240" height="56" fill="#FFF4DC" stroke="#D0D7DE"/>
+<rect x="607" y="431" width="240" height="56" fill="#DDF1DF" stroke="#D0D7DE"/>
+<rect x="37" y="487" width="330" height="56" fill="#F6F8FA" stroke="#D0D7DE"/>
+<rect x="367" y="487" width="240" height="56" fill="#FFE3E3" stroke="#D0D7DE"/>
+<rect x="607" y="487" width="240" height="56" fill="#FFE3E3" stroke="#D0D7DE"/>
+<circle cx="40" cy="655" r="9" fill="#D7191C"/>
+<circle cx="126" cy="655" r="9" fill="#8A939E"/>
+<circle cx="332" cy="655" r="9" fill="#2A9347"/>
+<rect x="28" y="594" width="881" height="36" rx="7" fill="#F6F8FA" stroke="#D0D7DE"/>
+<text x="75" y="205" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<text x="171" y="205" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<text x="267" y="205" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">C</text>
+<text x="363" y="205" font-size="14" fill="#8A939E" text-anchor="middle" font-weight="700">D</text>
+<text x="267" y="157" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">main (after)</text>
+<text x="363" y="253" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">before</text>
+<text x="53" y="353" font-size="16" fill="#1F2328" text-anchor="start" font-weight="700">Where are the changes from D?</text>
+<text x="383" y="353" font-size="16" fill="#1F2328" text-anchor="start" font-weight="700">Staging area</text>
+<text x="623" y="353" font-size="16" fill="#1F2328" text-anchor="start" font-weight="700">Working tree</text>
+<text x="53" y="409" font-size="16" fill="#1F2328" text-anchor="start" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">--soft</text>
+<text x="383" y="409" font-size="16" fill="#1F2328" text-anchor="start">kept, staged</text>
+<text x="623" y="409" font-size="16" fill="#1F2328" text-anchor="start">kept</text>
+<text x="53" y="465" font-size="16" fill="#1F2328" text-anchor="start" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">--mixed (default)</text>
+<text x="383" y="465" font-size="16" fill="#1F2328" text-anchor="start">unstaged</text>
+<text x="623" y="465" font-size="16" fill="#1F2328" text-anchor="start">kept</text>
+<text x="53" y="521" font-size="16" fill="#1F2328" text-anchor="start" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">--hard</text>
+<text x="383" y="521" font-size="16" fill="#1F2328" text-anchor="start">gone</text>
+<text x="623" y="521" font-size="16" fill="#1F2328" text-anchor="start">gone (deleted)</text>
+<text x="32" y="42" font-size="22" fill="#1F2328" text-anchor="start" font-weight="700">Reset: move the branch back</text>
+<text x="57" y="660" font-size="15" fill="#1F2328" text-anchor="start">Main</text>
+<text x="143" y="660" font-size="15" fill="#1F2328" text-anchor="start">Commit left behind</text>
+<text x="349" y="660" font-size="15" fill="#1F2328" text-anchor="start">Change is still there</text>
+<text x="44" y="618" font-size="15" fill="#1F2328" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">git reset [--soft | --mixed | --hard] HEAD~1</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 918 562" width="918" height="562" role="img" aria-label="Cherry-Pick" font-family="-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif">
+<title>Cherry-Pick</title><rect x="1" y="1" width="916" height="560" rx="14" fill="#fff" stroke="#D0D7DE" stroke-width="2"/>
+<path d="M75 200L555 200" fill="none" stroke="#D7191C" stroke-width="6" stroke-linecap="round"/>
+<path d="M75 200C123 200 123 297 171 297L459 297" fill="none" stroke="#6F35A5" stroke-width="6" stroke-linecap="round"/>
+<circle cx="75" cy="200" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="267" cy="200" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="555" cy="200" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="171" cy="297" r="17" fill="#6F35A5" stroke="#6F35A5" stroke-width="3"/>
+<path d="M411 217L452.1 268.2" stroke="#1580C0" stroke-width="3" fill="none" stroke-dasharray="6 5"/><path d="M459.0 276.8L457.2 264.2L447.0 272.3Z" fill="#1580C0"/>
+<circle cx="411" cy="200" r="17" fill="#1580C0" stroke="#1580C0" stroke-width="3"/>
+<circle cx="459" cy="297" r="17" fill="#1580C0" stroke="#1580C0" stroke-width="3"/>
+<path d="M572 200L636.0 200.0" stroke="#D7191C" stroke-width="5" fill="none"/><path d="M647.0 200.0L636.0 193.5L636.0 206.5Z" fill="#D7191C"/>
+<rect x="651" y="182" width="65" height="36" rx="7" fill="#D7191C"/>
+<path d="M476 297L540.0 296.8" stroke="#6F35A5" stroke-width="5" fill="none"/><path d="M551.0 296.8L540.0 290.3L540.0 303.3Z" fill="#6F35A5"/>
+<rect x="555" y="279" width="92" height="36" rx="7" fill="#6F35A5"/>
+<path d="M411 131L411.0 167.0" stroke="#1580C0" stroke-width="3" fill="none"/><path d="M411.0 178.0L417.5 167.0L404.5 167.0Z" fill="#1580C0"/>
+<rect x="283" y="93" width="256" height="38" rx="8" fill="#E2F0FB" stroke="#1580C0" stroke-width="1.8"/>
+<path d="M459 366L459.0 329.8" stroke="#1580C0" stroke-width="3" fill="none"/><path d="M459.0 318.8L452.5 329.8L465.5 329.8Z" fill="#1580C0"/>
+<rect x="341" y="366" width="237" height="38" rx="8" fill="#E2F0FB" stroke="#1580C0" stroke-width="1.8"/>
+<circle cx="40" cy="531" r="9" fill="#D7191C"/>
+<circle cx="126" cy="531" r="9" fill="#6F35A5"/>
+<circle cx="238" cy="531" r="9" fill="#1580C0"/>
+<rect x="28" y="470" width="862" height="36" rx="7" fill="#F6F8FA" stroke="#D0D7DE"/>
+<text x="75" y="205" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<text x="267" y="205" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<text x="555" y="205" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">C</text>
+<text x="171" y="302" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">R</text>
+<text x="411" y="205" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">F</text>
+<text x="459" y="302" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">F&#x27;</text>
+<text x="683" y="205" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">main</text>
+<text x="601" y="302" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">release</text>
+<text x="411" y="118" font-size="16" fill="#1F2328" text-anchor="middle" font-weight="700">A fix you need elsewhere</text>
+<text x="459" y="391" font-size="16" fill="#1F2328" text-anchor="middle" font-weight="700">A copy with a new hash</text>
+<text x="32" y="42" font-size="22" fill="#1F2328" text-anchor="start" font-weight="700">Cherry-Pick</text>
+<text x="57" y="536" font-size="15" fill="#1F2328" text-anchor="start">Main</text>
+<text x="143" y="536" font-size="15" fill="#1F2328" text-anchor="start">Release</text>
+<text x="255" y="536" font-size="15" fill="#1F2328" text-anchor="start">The fix</text>
+<text x="44" y="494" font-size="15" fill="#1F2328" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">git switch release &amp;&amp; git cherry-pick -x F</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1167 578" width="1167" height="578" role="img" aria-label="Trunk-Based Development" font-family="-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif">
+<title>Trunk-Based Development</title><rect x="1" y="1" width="1165" height="576" rx="14" fill="#fff" stroke="#D0D7DE" stroke-width="2"/>
+<path d="M75 288L843 288" fill="none" stroke="#D7191C" stroke-width="6" stroke-linecap="round"/>
+<path d="M75 288C123 288 123 376 171 376C219 376 219 288 267 288" fill="none" stroke="#2A9347" stroke-width="6" stroke-linecap="round"/>
+<path d="M267 288C315 288 315 376 363 376C411 376 411 288 459 288" fill="none" stroke="#2A9347" stroke-width="6" stroke-linecap="round"/>
+<path d="M459 288C507 288 507 376 555 376C603 376 603 288 651 288" fill="none" stroke="#2A9347" stroke-width="6" stroke-linecap="round"/>
+<path d="M651 288C699 288 699 376 747 376C795 376 795 288 843 288" fill="none" stroke="#2A9347" stroke-width="6" stroke-linecap="round"/>
+<path d="M459 288C507 288 507 200 555 200L747 200" fill="none" stroke="#6F35A5" stroke-width="6" stroke-linecap="round"/>
+<circle cx="171" cy="376" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="363" cy="376" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="555" cy="376" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="747" cy="376" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="75" cy="288" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="171" cy="288" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="267" cy="288" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="363" cy="288" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="459" cy="288" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="555" cy="288" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="651" cy="288" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="747" cy="288" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="843" cy="288" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="555" cy="200" r="17" fill="#6F35A5" stroke="#6F35A5" stroke-width="3"/>
+<circle cx="747" cy="200" r="17" fill="#6F35A5" stroke="#6F35A5" stroke-width="3"/>
+<path d="M860 288L981.6 288.0" stroke="#D7191C" stroke-width="5" fill="none"/><path d="M992.6 288.0L981.6 281.5L981.6 294.5Z" fill="#D7191C"/>
+<rect x="997" y="270" width="65" height="36" rx="7" fill="#D7191C"/>
+<path d="M764 200L828.0 200.0" stroke="#6F35A5" stroke-width="5" fill="none"/><path d="M839.0 200.0L828.0 193.5L828.0 206.5Z" fill="#6F35A5"/>
+<rect x="843" y="182" width="129" height="36" rx="7" fill="#6F35A5"/>
+<path d="M363 445L363.0 409.0" stroke="#2A9347" stroke-width="3" fill="none"/><path d="M363.0 398.0L356.5 409.0L369.5 409.0Z" fill="#2A9347"/>
+<rect x="226" y="445" width="274" height="38" rx="8" fill="#DDF1DF" stroke="#2A9347" stroke-width="1.8"/>
+<path d="M171 219L171.0 255.0" stroke="#D7191C" stroke-width="3" fill="none"/><path d="M171.0 266.0L177.5 255.0L164.5 255.0Z" fill="#D7191C"/>
+<rect x="77" y="181" width="265" height="38" rx="8" fill="#FFE3E3" stroke="#D7191C" stroke-width="1.8"/>
+<circle cx="40" cy="547" r="9" fill="#D7191C"/>
+<circle cx="195" cy="547" r="9" fill="#2A9347"/>
+<circle cx="419" cy="547" r="9" fill="#6F35A5"/>
+<text x="555" y="174" font-size="14" fill="#1F2328" text-anchor="middle" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">v1.0</text>
+<text x="747" y="174" font-size="14" fill="#1F2328" text-anchor="middle" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">v1.0.1</text>
+<text x="1029" y="293" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">main</text>
+<text x="908" y="205" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">release/1.0</text>
+<text x="363" y="470" font-size="16" fill="#1F2328" text-anchor="middle" font-weight="700">Merged within a day or two</text>
+<text x="209" y="206" font-size="16" fill="#1F2328" text-anchor="middle" font-weight="700">Everyone integrates often</text>
+<text x="32" y="42" font-size="22" fill="#1F2328" text-anchor="start" font-weight="700">Trunk-Based Development</text>
+<text x="57" y="552" font-size="15" fill="#1F2328" text-anchor="start">Main (trunk)</text>
+<text x="212" y="552" font-size="15" fill="#1F2328" text-anchor="start">Short-lived branches</text>
+<text x="436" y="552" font-size="15" fill="#1F2328" text-anchor="start">Release</text>
+</svg>

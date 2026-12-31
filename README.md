@@ -2,6 +2,8 @@
 
 Git commands from first commit to plumbing, each with a short description, the options worth knowing, and examples you can copy.
 
+**In a hurry?** Print the [one-page quick version (PDF)](docs/git-quick-reference.pdf).
+
 **How to read this**
 
 - `<angle brackets>` are values you replace. `[square brackets]` are optional.
@@ -606,6 +608,10 @@ logs/*
 | `git checkout <name>` | Older way to switch |
 | `git checkout -b <name>` | Older way to create and switch |
 
+**Detached HEAD:** commits made here belong to no branch until you create one.
+
+![Saving commits made in detached HEAD](images/detached-head.svg)
+
 **Manage**
 
 | Command | Description |
@@ -640,32 +646,15 @@ git branch --merged main --format='%(refname:short)' | grep -vx 'main' | xargs -
 
 **Merge commit:** both lines of history are kept and joined.
 
-```mermaid
-gitGraph
-    commit id: "A"
-    commit id: "B"
-    branch feature
-    commit id: "C"
-    commit id: "D"
-    checkout main
-    commit id: "E"
-    merge feature id: "Merge"
-```
+![A merge commit joining main and feature](images/merge-commit.svg)
 
 **Fast-forward:** `main` has no new commits, so its pointer just moves ahead.
 
-```mermaid
-flowchart LR
-    subgraph After
-        direction LR
-        A2["A"] --- B2["B"] --- C2["C"] --- D2["D<br/>main, feature"]
-    end
-    subgraph Before
-        direction LR
-        A1["A"] --- B1["B<br/>main"] --- C1["C"] --- D1["D<br/>feature"]
-    end
-    Before ==>|git merge feature| After
-```
+![Fast-forward merge before and after](images/fast-forward.svg)
+
+**Squash merge:** all the feature work lands on `main` as one new commit.
+
+![Squash merge creating a single commit](images/squash-merge.svg)
 
 | Command | Description |
 |---|---|
@@ -746,6 +735,10 @@ git merge --continue        # or: git rebase --continue / git cherry-pick --cont
 ---
 
 ## Stash
+
+Park unfinished work, do something else, then bring it back.
+
+![Stashing work to handle an urgent fix](images/stash.svg)
 
 | Command | Description |
 |---|---|
@@ -846,6 +839,10 @@ flowchart LR
 | `git pull --autostash` | Stash local changes around the pull |
 | `git pull <remote> <branch>` | Pull a specific branch |
 
+**When both sides have new commits**
+
+![git pull with merge compared with rebase](images/pull-merge-vs-rebase.svg)
+
 ```bash
 # See what is new before integrating it
 git fetch
@@ -899,6 +896,10 @@ git push origin HEAD~1:feature/login
 ---
 
 ## Tags
+
+Tags mark releases. Older versions can be patched on their own release branch.
+
+![Tagged releases and a backported fix](images/release-tags.svg)
 
 | Command | Description |
 |---|---|
@@ -1114,15 +1115,7 @@ git config blame.ignoreRevsFile .git-blame-ignore-revs
 
 Find the commit that introduced a bug with a binary search.
 
-```mermaid
-flowchart LR
-    S["git bisect start<br/>mark one bad, one good"] --> T["Git checks out<br/>the middle commit"]
-    T --> Q{"Does it work?"}
-    Q -->|git bisect good| N{"Suspects left?"}
-    Q -->|git bisect bad| N
-    N -->|Yes| T
-    N -->|No| F["First bad commit found<br/>git bisect reset"]
-```
+![Bisect narrowing nine commits down to the first bad one](images/bisect.svg)
 
 | Command | Description |
 |---|---|
@@ -1248,6 +1241,8 @@ flowchart TD
 
 **reset**
 
+![What soft, mixed and hard reset do](images/reset.svg)
+
 | Command | Moves branch | Resets index | Resets files |
 |---|---|---|---|
 | `git reset --soft <commit>` | Yes | No | No |
@@ -1263,6 +1258,8 @@ flowchart TD
 | `git reset --hard origin/main` | ⚠️ Make the branch match the remote exactly |
 
 **revert**
+
+![Reverting a commit with a new commit](images/revert.svg)
 
 | Command | Description |
 |---|---|
@@ -1288,30 +1285,17 @@ git restore --source=HEAD~2 config.yml
 
 ## Rebase
 
-**Before:** `feature` started from `B`, and `main` has moved on to `E`.
+Your commits are recreated on top of the new base, giving a straight history.
 
-```mermaid
-gitGraph
-    commit id: "A"
-    commit id: "B"
-    branch feature
-    commit id: "C"
-    commit id: "D"
-    checkout main
-    commit id: "E"
-```
+![Rebase before and after](images/rebase.svg)
 
-**After `git rebase main`:** your commits are recreated on top of `E` with new hashes, giving a straight history.
+**Interactive rebase** lets you combine, drop and reorder commits before sharing them.
 
-```mermaid
-gitGraph
-    commit id: "A"
-    commit id: "B"
-    commit id: "E"
-    branch feature
-    commit id: "C' (new)"
-    commit id: "D' (new)"
-```
+![Interactive rebase combining and dropping commits](images/interactive-rebase.svg)
+
+**`--onto`** moves a branch from one base to another.
+
+![Moving a feature branch from develop to main](images/rebase-onto.svg)
 
 | Command | Description |
 |---|---|
@@ -1373,18 +1357,7 @@ git rebase --onto main develop feature/login
 
 Copy one commit to another branch. The copy gets a new hash.
 
-```mermaid
-gitGraph
-    commit id: "A"
-    branch release
-    commit id: "R1"
-    checkout main
-    commit id: "B"
-    commit id: "Fix"
-    commit id: "C"
-    checkout release
-    cherry-pick id: "Fix"
-```
+![Cherry-picking a fix from main to release](images/cherry-pick.svg)
 
 | Command | Description |
 |---|---|
@@ -1454,6 +1427,8 @@ The reflog records where your branches and `HEAD` have been. It is local, and en
 | `git reflog delete <ref>@{<n>}` | ⚠️ Delete one entry |
 | `git fsck --lost-found` | Find commits and files nothing points to |
 | `git reset --hard ORIG_HEAD` | ⚠️ Undo the last merge, reset or rebase, if nothing has replaced `ORIG_HEAD` since |
+
+![Recovering lost commits from the reflog](images/reflog-recovery.svg)
 
 ```bash
 # Undo a bad reset
@@ -2100,56 +2075,21 @@ These may need separate packages, such as `git-svn`.
 
 **GitHub Flow**
 
-```mermaid
-gitGraph
-    commit id: "Start"
-    branch feature/login
-    commit id: "Add form"
-    commit id: "Review fixes"
-    checkout main
-    merge feature/login id: "Merge PR 1"
-    branch fix/typo
-    commit id: "Fix typo"
-    checkout main
-    merge fix/typo id: "Merge PR 2"
-```
+![GitHub Flow steps](images/github-flow.svg)
 
 **Git Flow**
 
-```mermaid
-gitGraph
-    commit id: "Init" tag: "v1.0"
-    branch develop
-    commit id: "Dev 1"
-    branch feature/search
-    commit id: "Search"
-    checkout develop
-    merge feature/search id: "Merge feature"
-    branch release/1.1
-    commit id: "Release prep"
-    checkout main
-    merge release/1.1 id: "Release" tag: "v1.1"
-    checkout develop
-    merge release/1.1 id: "Back-merge"
-    checkout main
-    branch hotfix/crash
-    commit id: "Hotfix"
-    checkout main
-    merge hotfix/crash id: "Patch" tag: "v1.1.1"
-    checkout develop
-    merge hotfix/crash id: "Hotfix to develop"
-```
+Features branch from `develop`. Releases branch from `develop` and merge into both `main` and `develop`. Hotfixes branch from `main` and also merge into both.
+
+![Git Flow with main, develop, feature, release and hotfix branches](images/git-flow.svg)
+
+**Trunk-based**
+
+![Trunk-based development with short-lived branches](images/trunk-based.svg)
 
 **Forking**
 
-```mermaid
-flowchart LR
-    U[("upstream<br/>original project")] -->|Fork on GitHub| O[("origin<br/>your fork")]
-    O -->|git clone| L["Your computer"]
-    L -->|git push| O
-    O -->|Pull request| U
-    U -->|git fetch upstream| L
-```
+![Forking workflow between upstream, origin and your branch](images/forking-workflow.svg)
 
 ```bash
 # Contribute to someone else's project
@@ -2306,3 +2246,14 @@ You may see these in older guides.
 - [GitHub Docs: Get started with Git](https://docs.github.com/en/get-started)
 
 Found a mistake or something missing? Issues and pull requests are welcome.
+
+To check your changes, run the same tests as GitHub Actions. They use temporary repositories and never touch your own.
+
+```bash
+python3 tests/check_readme.py
+bash tests/test_commands.sh
+```
+
+## License
+
+© 2026 Omar Emam. Licensed under [Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0). You may share and adapt this guide, including commercially, as long as you give credit, link to the license and say if you made changes.

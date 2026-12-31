@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 764 554" width="764" height="554" role="img" aria-label="Fast-Forward Merge" font-family="-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif">
+<title>Fast-Forward Merge</title><rect x="1" y="1" width="762" height="552" rx="14" fill="#fff" stroke="#D0D7DE" stroke-width="2"/>
+<path d="M75 200L171 200" fill="none" stroke="#D7191C" stroke-width="6" stroke-linecap="round"/>
+<path d="M171 200L363 200" fill="none" stroke="#2A9347" stroke-width="6" stroke-linecap="round"/>
+<path d="M75 385L363 385" fill="none" stroke="#D7191C" stroke-width="6" stroke-linecap="round"/>
+<circle cx="75" cy="200" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="75" cy="385" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="171" cy="200" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="171" cy="385" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="267" cy="200" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="267" cy="385" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<circle cx="363" cy="200" r="17" fill="#2A9347" stroke="#2A9347" stroke-width="3"/>
+<circle cx="363" cy="385" r="17" fill="#D7191C" stroke="#D7191C" stroke-width="3"/>
+<rect x="142" y="138" width="57" height="28" rx="6" fill="#D7191C"/>
+<path d="M171 166L171.0 169.0" stroke="#D7191C" stroke-width="3" fill="none"/><path d="M171.0 180.0L177.5 169.0L164.5 169.0Z" fill="#D7191C"/>
+<path d="M380 200L444.0 200.0" stroke="#2A9347" stroke-width="5" fill="none"/><path d="M455.0 200.0L444.0 193.5L444.0 206.5Z" fill="#2A9347"/>
+<rect x="459" y="182" width="92" height="36" rx="7" fill="#2A9347"/>
+<rect x="334" y="323" width="57" height="28" rx="6" fill="#D7191C"/>
+<path d="M363 351L363.0 353.8" stroke="#D7191C" stroke-width="3" fill="none"/><path d="M363.0 364.8L369.5 353.8L356.5 353.8Z" fill="#D7191C"/>
+<path d="M380 385L444.0 384.8" stroke="#2A9347" stroke-width="5" fill="none"/><path d="M455.0 384.8L444.0 378.3L444.0 391.3Z" fill="#2A9347"/>
+<rect x="459" y="367" width="92" height="36" rx="7" fill="#2A9347"/>
+<circle cx="40" cy="523" r="9" fill="#D7191C"/>
+<circle cx="126" cy="523" r="9" fill="#2A9347"/>
+<rect x="28" y="462" width="708" height="36" rx="7" fill="#F6F8FA" stroke="#D0D7DE"/>
+<text x="32" y="103" font-size="17" fill="#57606A" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Before</text>
+<text x="32" y="288" font-size="17" fill="#57606A" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">After: the main pointer moves ahead, with no new commit</text>
+<text x="75" y="205" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<text x="75" y="390" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<text x="171" y="205" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<text x="171" y="390" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<text x="267" y="205" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">C</text>
+<text x="267" y="390" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">C</text>
+<text x="363" y="205" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">D</text>
+<text x="363" y="390" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">D</text>
+<text x="171" y="157" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">main</text>
+<text x="505" y="205" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">feature</text>
+<text x="363" y="342" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">main</text>
+<text x="505" y="390" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">feature</text>
+<text x="32" y="42" font-size="22" fill="#1F2328" text-anchor="start" font-weight="700">Fast-Forward Merge</text>
+<text x="57" y="528" font-size="15" fill="#1F2328" text-anchor="start">Main</text>
+<text x="143" y="528" font-size="15" fill="#1F2328" text-anchor="start">Feature</text>
+<text x="44" y="486" font-size="15" fill="#1F2328" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">git switch main &amp;&amp; git merge --ff-only feature</text>
+</svg>
