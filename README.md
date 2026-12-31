@@ -123,9 +123,21 @@ git push -u origin feature/login
 | Upstream | The remote branch your local branch tracks |
 | Fast-forward | Moving a branch pointer ahead without a merge commit |
 
-```text
- Working tree  --git add-->  Index  --git commit-->  Repository  --git push-->   Remote
- Working tree  <-git restore- Index <-git restore --staged- Repository <-git fetch- Remote
+**How changes move between areas**
+
+```mermaid
+sequenceDiagram
+    participant W as Working tree
+    participant I as Index (staging)
+    participant L as Local repository
+    participant R as Remote
+    W->>I: git add
+    I->>L: git commit
+    L->>R: git push
+    R->>L: git fetch
+    R->>W: git pull (fetch + merge or rebase)
+    L->>I: git restore --staged
+    I->>W: git restore
 ```
 
 **File states**
@@ -138,6 +150,20 @@ git push -u origin feature/login
 | Committed | Stored in the repository |
 | Ignored | Matches a `.gitignore` rule |
 
+**File lifecycle**
+
+```mermaid
+stateDiagram-v2
+    [*] --> Untracked: create file
+    Untracked --> Staged: git add
+    Staged --> Committed: git commit
+    Committed --> Modified: edit file
+    Modified --> Staged: git add
+    Staged --> Modified: git restore --staged
+    Modified --> Committed: git restore
+    Committed --> Untracked: git rm --cached, then commit
+```
+
 **Object types**
 
 | Type | Stores |
@@ -146,6 +172,20 @@ git push -u origin feature/login
 | tree | A directory listing (names, modes, blobs, other trees) |
 | commit | A tree, parent commit(s) and metadata |
 | tag | An annotated tag: target, tagger, message, optional signature |
+
+**How refs and objects connect**
+
+```mermaid
+flowchart LR
+    HEAD --> main["branch: main"]
+    main --> C2["commit C2"]
+    v1["tag: v1.0"] --> C1["commit C1"]
+    C2 -->|parent| C1
+    C2 --> T["tree: project root"]
+    T --> B1["blob: README.md"]
+    T --> S["tree: src/"]
+    S --> B2["blob: app.js"]
+```
 
 ---
 
@@ -598,6 +638,35 @@ git branch --merged main --format='%(refname:short)' | grep -vx 'main' | xargs -
 
 ## Merge
 
+**Merge commit:** both lines of history are kept and joined.
+
+```mermaid
+gitGraph
+    commit id: "A"
+    commit id: "B"
+    branch feature
+    commit id: "C"
+    commit id: "D"
+    checkout main
+    commit id: "E"
+    merge feature id: "Merge"
+```
+
+**Fast-forward:** `main` has no new commits, so its pointer just moves ahead.
+
+```mermaid
+flowchart LR
+    subgraph After
+        direction LR
+        A2["A"] --- B2["B"] --- C2["C"] --- D2["D<br/>main, feature"]
+    end
+    subgraph Before
+        direction LR
+        A1["A"] --- B1["B<br/>main"] --- C1["C"] --- D1["D<br/>feature"]
+    end
+    Before ==>|git merge feature| After
+```
+
 | Command | Description |
 |---|---|
 | `git merge <branch>` | Merge a branch into the current one |
@@ -747,6 +816,13 @@ git remote set-url --add --push origin git@gitlab.com:user/repo.git
 ## Fetch and Pull
 
 `fetch` downloads without changing your files. `pull` is `fetch` followed by a merge or rebase.
+
+```mermaid
+flowchart LR
+    R[("Remote<br/>main")] -->|git fetch| T["origin/main<br/>(remote-tracking)"]
+    T -->|git merge or git rebase| L["main<br/>(your branch)"]
+    R ==>|"git pull = both steps"| L
+```
 
 | Command | Description |
 |---|---|
@@ -1038,6 +1114,16 @@ git config blame.ignoreRevsFile .git-blame-ignore-revs
 
 Find the commit that introduced a bug with a binary search.
 
+```mermaid
+flowchart LR
+    S["git bisect start<br/>mark one bad, one good"] --> T["Git checks out<br/>the middle commit"]
+    T --> Q{"Does it work?"}
+    Q -->|git bisect good| N{"Suspects left?"}
+    Q -->|git bisect bad| N
+    N -->|Yes| T
+    N -->|No| F["First bad commit found<br/>git bisect reset"]
+```
+
 | Command | Description |
 |---|---|
 | `git bisect start` | Begin |
@@ -1065,6 +1151,16 @@ git bisect reset
 ---
 
 ## Selecting Revisions
+
+`~` walks back through first parents. `^` chooses which parent of a merge.
+
+```mermaid
+flowchart RL
+    H["HEAD<br/>(merge commit)"] -->|first parent| P1["HEAD~1 = HEAD^1"]
+    H -->|second parent| P2["HEAD^2"]
+    P1 --> G1["HEAD~2 = HEAD^1^1"]
+    P2 --> G2["HEAD^2~1"]
+```
 
 | Syntax | Meaning |
 |---|---|
@@ -1113,6 +1209,20 @@ git add -- ':!secrets/'
 ## Undo Changes
 
 **Which one do I need?**
+
+```mermaid
+flowchart TD
+    Q1{"Is it committed?"}
+    Q1 -->|No| Q2{"Is it staged?"}
+    Q1 -->|Yes| Q3{"Already pushed<br/>or shared?"}
+    Q2 -->|"No, discard edits"| A["⚠️ git restore FILE"]
+    Q2 -->|"Yes, just unstage"| B["git restore --staged FILE"]
+    Q3 -->|Yes| C["git revert COMMIT"]
+    Q3 -->|No| Q4{"Keep the changes?"}
+    Q4 -->|"Yes, staged"| D["git reset --soft HEAD~1"]
+    Q4 -->|"Yes, unstaged"| E["git reset HEAD~1"]
+    Q4 -->|"No, delete them"| F["⚠️ git reset --hard HEAD~1"]
+```
 
 | I want to... | Command |
 |---|---|
@@ -1178,6 +1288,31 @@ git restore --source=HEAD~2 config.yml
 
 ## Rebase
 
+**Before:** `feature` started from `B`, and `main` has moved on to `E`.
+
+```mermaid
+gitGraph
+    commit id: "A"
+    commit id: "B"
+    branch feature
+    commit id: "C"
+    commit id: "D"
+    checkout main
+    commit id: "E"
+```
+
+**After `git rebase main`:** your commits are recreated on top of `E` with new hashes, giving a straight history.
+
+```mermaid
+gitGraph
+    commit id: "A"
+    commit id: "B"
+    commit id: "E"
+    branch feature
+    commit id: "C' (new)"
+    commit id: "D' (new)"
+```
+
 | Command | Description |
 |---|---|
 | `git rebase <base>` | ⚠️ Replay your commits on top of `<base>` |
@@ -1235,6 +1370,21 @@ git rebase --onto main develop feature/login
 ---
 
 ## Cherry-pick
+
+Copy one commit to another branch. The copy gets a new hash.
+
+```mermaid
+gitGraph
+    commit id: "A"
+    branch release
+    commit id: "R1"
+    checkout main
+    commit id: "B"
+    commit id: "Fix"
+    commit id: "C"
+    checkout release
+    cherry-pick id: "Fix"
+```
 
 | Command | Description |
 |---|---|
@@ -1947,6 +2097,59 @@ These may need separate packages, such as `git-svn`.
 | Trunk-based | Very small, frequent merges to `main`, often with feature flags | Strong CI/CD |
 | Git Flow | `main`, `develop`, `feature/*`, `release/*`, `hotfix/*` | Scheduled, versioned releases |
 | Forking | Everyone works in their own fork | Open source |
+
+**GitHub Flow**
+
+```mermaid
+gitGraph
+    commit id: "Start"
+    branch feature/login
+    commit id: "Add form"
+    commit id: "Review fixes"
+    checkout main
+    merge feature/login id: "Merge PR 1"
+    branch fix/typo
+    commit id: "Fix typo"
+    checkout main
+    merge fix/typo id: "Merge PR 2"
+```
+
+**Git Flow**
+
+```mermaid
+gitGraph
+    commit id: "Init" tag: "v1.0"
+    branch develop
+    commit id: "Dev 1"
+    branch feature/search
+    commit id: "Search"
+    checkout develop
+    merge feature/search id: "Merge feature"
+    branch release/1.1
+    commit id: "Release prep"
+    checkout main
+    merge release/1.1 id: "Release" tag: "v1.1"
+    checkout develop
+    merge release/1.1 id: "Back-merge"
+    checkout main
+    branch hotfix/crash
+    commit id: "Hotfix"
+    checkout main
+    merge hotfix/crash id: "Patch" tag: "v1.1.1"
+    checkout develop
+    merge hotfix/crash id: "Hotfix to develop"
+```
+
+**Forking**
+
+```mermaid
+flowchart LR
+    U[("upstream<br/>original project")] -->|Fork on GitHub| O[("origin<br/>your fork")]
+    O -->|git clone| L["Your computer"]
+    L -->|git push| O
+    O -->|Pull request| U
+    U -->|git fetch upstream| L
+```
 
 ```bash
 # Contribute to someone else's project
